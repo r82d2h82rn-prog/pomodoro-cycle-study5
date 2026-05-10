@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ===== SEO基本 ===== -->
+    <title>ポモドーロサイクル｜無料の勉強タイマー・学習記録アプリ</title>
+    <meta name="description" content="ポモドーロサイクルは、25分勉強・5分休憩のポモドーロ法とストップウォッチで学習時間を管理する無料アプリです。科目別の勉強記録、週間グラフ、レベルアップ機能で学習習慣を継続しよう。" />
+    <meta name="keywords" content="ポモドーロ,勉強アプリ,勉強タイマー,学習記録,ポモドーロタイマー,無料,ストップウォッチ,学習管理,勉強時間,ポモドーロ法,集中,勉強習慣" />
+    <meta name="author" content="ポモドーロサイクル" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://pomodoro-cycle.vercel.app/" />
+
+    <!-- ===== OGP (SNSシェア用) ===== -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://pomodoro-cycle.vercel.app/" />
+    <meta property="og:title" content="ポモドーロサイクル｜無料の勉強タイマー・学習記録アプリ" />
+    <meta property="og:description" content="ポモドーロ法とストップウォッチで勉強時間を管理。科目別記録・週間グラフ・レベルアップで学習習慣を継続しよう。完全無料。" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:site_name" content="ポモドーロサイクル" />
+
+    <!-- ===== Twitter Card ===== -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="ポモドーロサイクル｜無料の勉強タイマー" />
+    <meta name="twitter:description" content="ポモドーロ法で勉強時間を管理。科目別記録・レベルアップ機能付き。完全無料。" />
+
+    <!-- ===== 構造化データ (JSON-LD) ===== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "ポモドーロサイクル",
+      "description": "ポモドーロ法とストップウォッチで勉強時間を管理する無料Webアプリ。科目別の学習記録、週間グラフ、レベルアップ機能で学習習慣を継続できます。",
+      "url": "https://pomodoro-cycle.vercel.app/",
+      "applicationCategory": "EducationApplication",
+      "operatingSystem": "Web",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "JPY"
+      },
+      "featureList": [
+        "ポモドーロタイマー（25分勉強・5分休憩）",
+        "ストップウォッチ",
+        "科目別勉強記録（英語・国語・数学・理科・社会）",
+        "週間勉強グラフ",
+        "レベルアップ・称号システム",
+        "カレンダー形式の学習記録"
+      ],
+      "inLanguage": "ja"
+    }
+    </script>
+
+    <!-- ===== フォント ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- ===== PWA ===== -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#0f0c29" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="ポモドーロサイクル" />
+
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body { background: #0f0c29; }
+      #root { min-height: 100vh; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
